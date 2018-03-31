@@ -1,3 +1,5 @@
+_Here are some technical considerations on how to organize functions that need to access the state._
+
 # Powers
 
 Cards and Skills have a power. It's the effective ability of the card/skill.  
