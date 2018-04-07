@@ -1,6 +1,6 @@
 Players take one action per turn in a crystalHunt game.
 Action are defined by the power name (aka the power triggered), the caracs associated with the action (see below) and an optional action target.
-
+Note : Need a rule clarification, as actions could have an empowered effect based on the fact the the player's (or the target's) cell is crystallized (aka: Heal 1, Heal 3 if crystallized).
 ## Power
 Power are a transformation of the state based on the expected power effect (aka : damaging, moving an avatar, changing a cell status on the map, ...). They takes some 'caracs' as inputs to customize their effect (aka: attackValue, moveRange,...).
 
@@ -39,7 +39,7 @@ Equipments are not offering new or alternative actions (Redesign the model ? Equ
 # Card lifecycle
 Card are related to actions, but they mutate during their lifecycle depending on their initial type.
 Skill and spell cards lifecycle is simple, pick one and it will change the avalaible action for the relative category based on the action of the card.   
-Equipment lifecycle is a two-step process, pick it first, then you need to equip it. When first picked, the card is now associated with the card has a new skill with Equip power. When Equip is triggered, the card becomes a real equipment attached to the category actions.   
+Equipment lifecycle is a two-step process, pick it first, then you need to equip it. When first picked, the card is now associated with the category as a new skill with Equip power (could be a specific Wisdom skill as for Enchantment??). When Equip is triggered, the card becomes a real equipment attached to the category actions.   
 NOT IMPLEMENTED YET : Equipment are directly attached to the category whithout the need of an equip action first.    
 Enchantment lifecycle is similar to equipment, but instead of becoming a new-one-shot-skill, they become Intelligence Spell whith Enchant power. And still needed to trigger the enchant spell to be associated whith their target category.   
 NOT IMPLEMENTED YET : Same as Equipment.    
