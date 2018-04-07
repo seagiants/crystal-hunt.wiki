@@ -5,7 +5,10 @@ Action are defined by the power name (aka the power triggered), the caracs assoc
 Power are a transformation of the state based on the expected power effect (aka : damaging, moving an avatar, changing a cell status on the map, ...). They takes some 'caracs' as inputs to customize their effect (aka: attackValue, moveRange,...).
 
 ## Caracs
-Caracs are specific value associated with a player - players have basic caracs (aka: attackValue = 1) -, with action - actions have caracs value associated with their power effect to customize the action (aka: Jumping adds a moveRange of 2), with cards (aka: an equipment sword card adds a general +2 attackValue). 
+Caracs are specific value associated with :
+ * a player - players have basic caracs (aka: attackValue = 1) -, 
+ * with action - actions have caracs value associated with their power effect to customize the action (aka: Jumping adds a moveRange of 2), 
+ * with cards (aka: an equipment sword card adds a general +2 attackValue). => Probably redondant with action...
 
 In crystalHunt, actions are categorized in 4 :
  * Dexterity : Actions generally based on movement
