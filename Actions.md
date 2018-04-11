@@ -29,12 +29,28 @@ Skill are standard actions, as BasicMove, BasicAttack, Crystallize, DrawOneEach.
 Spells are magic actions that overcome skills of the same category. If a player has a spell of a specific category, then the avalaible action to the player is the spell's one. The skill's one will remain available after the spell was exhausted.
 Spells have a charge value carac, which represent a use counter. When 0, the spell is exhausted and discarded.
 
+## Crystallize
+Most of spells are empowered if cast from a crystallize room.
+
+## Upgrade
+Some spells have an upgraded version, when exhausted it's their upgraded version that go back into the deck.
+
+
 # Enchantment
 Enchantment are automatic magic actions that trigger at the beginning or the end of the turn. If they take target, it is automatically acquired (aka: current player, closest monster,...). They don't overcom skills or spells, they're juste additionnal actions triggered during player's turn.
 One player could only have one enchantment of a specific category active at a time. Will he pick a new one, the older is discarded.
 
+## Crystalize
+Most enchantment effects only trigger if the player is on a crystalize room.
+
+## Upgrade
+No upgrade mechanism for enchantment yet.
+
 # Equipment
 Equipments are not offering new or alternative actions (Redesign the model ? Equip an equipment is the action card), but they add new caracs value that adds to skill's (rule point : should adds to spell and enchantment too ??) caracs when the relative action is triggered (Sword is an equipment, til equipped, basicAttack Skill will have a +2 attackValue bonus).
+
+## Crystalize and upgrade
+Some equipments have an upgraded version, if so and their equipped on a crystalize room, it's their equipped version that will benefits the player.
 
 # Card lifecycle
 Card are related to actions, but they mutate during their lifecycle depending on their initial type.
