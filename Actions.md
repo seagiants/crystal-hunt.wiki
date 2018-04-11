@@ -50,7 +50,7 @@ No upgrade mechanism for enchantment yet.
 Equipments are not offering new or alternative actions (Redesign the model ? Equip an equipment is the action card), but they add new caracs value that adds to skill's (rule point : should adds to spell and enchantment too ??) caracs when the relative action is triggered (Sword is an equipment, til equipped, basicAttack Skill will have a +2 attackValue bonus).
 
 ## Crystalize and upgrade
-Some equipments have an upgraded version, if so and their equipped on a crystalize room, it's their equipped version that will benefits the player.
+Some equipments have an upgraded version, if so and their equipped on a crystalize room, it's their upgraded version that will benefits the player.
 
 # Card lifecycle
 Card are related to actions, but they mutate during their lifecycle depending on their initial type.
