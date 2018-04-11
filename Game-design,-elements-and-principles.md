@@ -23,5 +23,5 @@ To help players, they can draw cards that will enhance one the four actions.
 At their turn, players must choose one of the following main action:
 * Move: initially, moving from your current position to one of the adjacent room
 * Draw: draw a card, that immediately enhance one of your action
-* Crystalize: ???
+* Crystalize: Gathering the all around magic to empower further actions
 * Attack: you know, with swords and magic =)
