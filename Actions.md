@@ -1,4 +1,7 @@
-Players take one action per turn in a crystalHunt game.
+A player's turn in CrystalHunt game is composed of several triggered actions.  
+Player could trigger actions by selecting an action Category (Strength, Intelligence, Wisdom, Dexterity).   
+These "player's actions" are limited, by default its 2 per turn, triggering its second player's action will end the turn for the player.  
+
 Action are defined by the power name (aka the power triggered), the caracs associated with the action (see below) and an optional action target.
 Note : Need a rule clarification, as actions could have an empowered effect based on the fact the the player's (or the target's) cell is crystallized (aka: Heal 1, Heal 3 if crystallized).
 ## Power
